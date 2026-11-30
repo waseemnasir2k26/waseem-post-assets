@@ -6,7 +6,7 @@ These are professional/public-facing photos, already intended for social posting
 
 ## Status
 
-Last reviewed: October 2026 · release v2026.10
+Last reviewed: November 2026 · release v2026.11
 
 `img/` — 25 rotation images, LinkedIn-optimized (max 1600px, ~85% JPEG).
 `manifest.json` — list of `file` / `category` / `url` entries for each image, used by the drafter.
